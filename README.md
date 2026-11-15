@@ -7,6 +7,7 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
+- [Review proposals for the shadcn admin UI](https://github.com/rem42/Stack/pull/3) on **rem42/Stack** (open)
 - [[AdminBundle] Fix ghost secondary buttons hover in dark mode](https://github.com/Sylius/Sylius/pull/19335) on **Sylius/Sylius** (merged)
 - [[BootstrapAdminUi] Fix ghost secondary buttons hover in dark mode](https://github.com/Sylius/Stack/pull/406) on **Sylius/Stack** (merged)
 - [ci: add PR checks with Lighthouse](https://github.com/camilleislasse/camilleislasse.github.io/pull/6) on **camilleislasse/camilleislasse.github.io** (open)
@@ -21,7 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [feat: read a thread an author writes as replies to themselves in order](https://github.com/dev-null-sh/dev-null.sh/pull/449) on **dev-null-sh/dev-null.sh** (merged)
 - [fix: link each starrer in a grouped notification to their profile](https://github.com/dev-null-sh/dev-null.sh/pull/353) on **dev-null-sh/dev-null.sh** (merged)
 - [feat: add image attachments to CLI commits](https://github.com/dev-null-sh/dev-null.sh/pull/339) on **dev-null-sh/dev-null.sh** (merged)
-- [chore: remove max payload achievement](https://github.com/dev-null-sh/dev-null.sh/pull/331) on **dev-null-sh/dev-null.sh** (merged)
 
 ### Connect
 
