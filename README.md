@@ -7,7 +7,7 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
-- [Review proposals for the shadcn admin UI](https://github.com/rem42/Stack/pull/3) on **rem42/Stack** (open)
+- [Review proposals for the shadcn admin UI](https://github.com/rem42/Stack/pull/3) on **rem42/Stack** (merged)
 - [[AdminBundle] Fix ghost secondary buttons hover in dark mode](https://github.com/Sylius/Sylius/pull/19335) on **Sylius/Sylius** (merged)
 - [[BootstrapAdminUi] Fix ghost secondary buttons hover in dark mode](https://github.com/Sylius/Stack/pull/406) on **Sylius/Stack** (merged)
 - [ci: add PR checks with Lighthouse](https://github.com/camilleislasse/camilleislasse.github.io/pull/6) on **camilleislasse/camilleislasse.github.io** (open)
