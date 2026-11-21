@@ -7,6 +7,9 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
+- [Run the grid assistant on Symfony AI 1.0](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/61) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (open)
+- [feat: Stop the build on a missing translation key](https://github.com/opencolibri/opencolibri.github.io/pull/7) on **opencolibri/opencolibri.github.io** (merged)
+- [chore: Add astro check to type-check the site](https://github.com/opencolibri/opencolibri.github.io/pull/6) on **opencolibri/opencolibri.github.io** (merged)
 - [Review proposals for the shadcn admin UI](https://github.com/rem42/Stack/pull/3) on **rem42/Stack** (merged)
 - [[AdminBundle] Fix ghost secondary buttons hover in dark mode](https://github.com/Sylius/Sylius/pull/19335) on **Sylius/Sylius** (merged)
 - [[BootstrapAdminUi] Fix ghost secondary buttons hover in dark mode](https://github.com/Sylius/Stack/pull/406) on **Sylius/Stack** (merged)
@@ -19,9 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [feat: build the contributors list on /about from GitHub](https://github.com/dev-null-sh/dev-null.sh/pull/488) on **dev-null-sh/dev-null.sh** (merged)
 - [feat: link the URLs in a profile bio](https://github.com/dev-null-sh/dev-null.sh/pull/463) on **dev-null-sh/dev-null.sh** (open)
 - [fix: require 50 characters for issue commands](https://github.com/dev-null-sh/dev-null.sh/pull/458) on **dev-null-sh/dev-null.sh** (open)
-- [feat: read a thread an author writes as replies to themselves in order](https://github.com/dev-null-sh/dev-null.sh/pull/449) on **dev-null-sh/dev-null.sh** (merged)
-- [fix: link each starrer in a grouped notification to their profile](https://github.com/dev-null-sh/dev-null.sh/pull/353) on **dev-null-sh/dev-null.sh** (merged)
-- [feat: add image attachments to CLI commits](https://github.com/dev-null-sh/dev-null.sh/pull/339) on **dev-null-sh/dev-null.sh** (merged)
 
 ### Connect
 
