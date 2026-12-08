@@ -7,6 +7,11 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
+- [feat(core): decode Claude Code stream-json events](https://github.com/MultimodLabs/julka/pull/5) on **MultimodLabs/julka** (merged)
+- [docs: add TDD, SOLID and no-comment rules](https://github.com/MultimodLabs/julka/pull/4) on **MultimodLabs/julka** (merged)
+- [ci: cache Tauri system packages](https://github.com/MultimodLabs/julka/pull/3) on **MultimodLabs/julka** (merged)
+- [docs: add install guide for macOS and Windows](https://github.com/MultimodLabs/julka/pull/2) on **MultimodLabs/julka** (merged)
+- [fix: pin pnpm in lockfile so frozen install works in CI](https://github.com/MultimodLabs/julka/pull/1) on **MultimodLabs/julka** (merged)
 - [Let Dependabot update the GitHub Actions only](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/63) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (merged)
 - [Record the breaking change of the Symfony AI 1.0 migration in the changelog](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/62) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (merged)
 - [Run the grid assistant on Symfony AI 1.0](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/61) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (merged)
@@ -17,11 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [[BootstrapAdminUi] Fix ghost secondary buttons hover in dark mode](https://github.com/Sylius/Stack/pull/406) on **Sylius/Stack** (merged)
 - [ci: add PR checks with Lighthouse](https://github.com/camilleislasse/camilleislasse.github.io/pull/6) on **camilleislasse/camilleislasse.github.io** (open)
 - [feat(cv): add the Sylius Key Contributor nomination](https://github.com/camilleislasse/camilleislasse.github.io/pull/5) on **camilleislasse/camilleislasse.github.io** (merged)
-- [feat(home): rework the homepage layout](https://github.com/camilleislasse/camilleislasse.github.io/pull/4) on **camilleislasse/camilleislasse.github.io** (merged)
-- [fix(cv): describe the actual plugin work from merged PRs](https://github.com/camilleislasse/camilleislasse.github.io/pull/3) on **camilleislasse/camilleislasse.github.io** (merged)
-- [feat(cv): link the CV PDF from the homepage](https://github.com/camilleislasse/camilleislasse.github.io/pull/2) on **camilleislasse/camilleislasse.github.io** (merged)
-- [feat(cv): printable CV page and automated PDF generation](https://github.com/camilleislasse/camilleislasse.github.io/pull/1) on **camilleislasse/camilleislasse.github.io** (merged)
-- [feat: build the contributors list on /about from GitHub](https://github.com/dev-null-sh/dev-null.sh/pull/488) on **dev-null-sh/dev-null.sh** (merged)
 
 ### Connect
 
