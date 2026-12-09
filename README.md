@@ -7,7 +7,9 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
-- [feat(core): drive an agent session](https://github.com/MultimodLabs/julka/pull/6) on **MultimodLabs/julka** (open)
+- [feat(core): supervise concurrent agent sessions](https://github.com/MultimodLabs/julka/pull/8) on **MultimodLabs/julka** (merged)
+- [chore: run tests and the core coverage gate before every push](https://github.com/MultimodLabs/julka/pull/7) on **MultimodLabs/julka** (merged)
+- [feat(core): drive an agent session](https://github.com/MultimodLabs/julka/pull/6) on **MultimodLabs/julka** (merged)
 - [feat(core): decode Claude Code stream-json events](https://github.com/MultimodLabs/julka/pull/5) on **MultimodLabs/julka** (merged)
 - [docs: add TDD, SOLID and no-comment rules](https://github.com/MultimodLabs/julka/pull/4) on **MultimodLabs/julka** (merged)
 - [ci: cache Tauri system packages](https://github.com/MultimodLabs/julka/pull/3) on **MultimodLabs/julka** (merged)
@@ -20,8 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [chore: Add astro check to type-check the site](https://github.com/opencolibri/opencolibri.github.io/pull/6) on **opencolibri/opencolibri.github.io** (merged)
 - [Review proposals for the shadcn admin UI](https://github.com/rem42/Stack/pull/3) on **rem42/Stack** (merged)
 - [[AdminBundle] Fix ghost secondary buttons hover in dark mode](https://github.com/Sylius/Sylius/pull/19335) on **Sylius/Sylius** (merged)
-- [[BootstrapAdminUi] Fix ghost secondary buttons hover in dark mode](https://github.com/Sylius/Stack/pull/406) on **Sylius/Stack** (merged)
-- [ci: add PR checks with Lighthouse](https://github.com/camilleislasse/camilleislasse.github.io/pull/6) on **camilleislasse/camilleislasse.github.io** (open)
 
 ### Connect
 
