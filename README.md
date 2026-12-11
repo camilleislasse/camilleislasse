@@ -7,6 +7,7 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
+- [feat: run Claude through ACP and rebuild the desktop app around sessions](https://github.com/MultimodLabs/julka/pull/9) on **MultimodLabs/julka** (open)
 - [feat(core): supervise concurrent agent sessions](https://github.com/MultimodLabs/julka/pull/8) on **MultimodLabs/julka** (merged)
 - [chore: run tests and the core coverage gate before every push](https://github.com/MultimodLabs/julka/pull/7) on **MultimodLabs/julka** (merged)
 - [feat(core): drive an agent session](https://github.com/MultimodLabs/julka/pull/6) on **MultimodLabs/julka** (merged)
@@ -21,7 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [feat: Stop the build on a missing translation key](https://github.com/opencolibri/opencolibri.github.io/pull/7) on **opencolibri/opencolibri.github.io** (merged)
 - [chore: Add astro check to type-check the site](https://github.com/opencolibri/opencolibri.github.io/pull/6) on **opencolibri/opencolibri.github.io** (merged)
 - [Review proposals for the shadcn admin UI](https://github.com/rem42/Stack/pull/3) on **rem42/Stack** (merged)
-- [[AdminBundle] Fix ghost secondary buttons hover in dark mode](https://github.com/Sylius/Sylius/pull/19335) on **Sylius/Sylius** (merged)
 
 ### Connect
 
