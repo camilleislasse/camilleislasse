@@ -7,7 +7,9 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
-- [feat: run Claude through ACP and rebuild the desktop app around sessions](https://github.com/MultimodLabs/julka/pull/9) on **MultimodLabs/julka** (open)
+- [perf: open sessions faster](https://github.com/MultimodLabs/julka/pull/10) on **MultimodLabs/julka** (merged)
+- [fix: tidy up popup, use toggles for all options](https://github.com/BaylorFarrell/-udm-14-Chrome-Rewrite/pull/1) on **BaylorFarrell/-udm-14-Chrome-Rewrite** (open)
+- [feat: run Claude through ACP and rebuild the desktop app around sessions](https://github.com/MultimodLabs/julka/pull/9) on **MultimodLabs/julka** (merged)
 - [feat(core): supervise concurrent agent sessions](https://github.com/MultimodLabs/julka/pull/8) on **MultimodLabs/julka** (merged)
 - [chore: run tests and the core coverage gate before every push](https://github.com/MultimodLabs/julka/pull/7) on **MultimodLabs/julka** (merged)
 - [feat(core): drive an agent session](https://github.com/MultimodLabs/julka/pull/6) on **MultimodLabs/julka** (merged)
@@ -20,8 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [Record the breaking change of the Symfony AI 1.0 migration in the changelog](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/62) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (merged)
 - [Run the grid assistant on Symfony AI 1.0](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/61) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (merged)
 - [feat: Stop the build on a missing translation key](https://github.com/opencolibri/opencolibri.github.io/pull/7) on **opencolibri/opencolibri.github.io** (merged)
-- [chore: Add astro check to type-check the site](https://github.com/opencolibri/opencolibri.github.io/pull/6) on **opencolibri/opencolibri.github.io** (merged)
-- [Review proposals for the shadcn admin UI](https://github.com/rem42/Stack/pull/3) on **rem42/Stack** (merged)
 
 ### Connect
 
