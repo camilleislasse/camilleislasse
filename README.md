@@ -7,6 +7,8 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
+- [feat: start agents on forge tickets in their own worktree](https://github.com/MultimodLabs/julka/pull/14) on **MultimodLabs/julka** (open)
+- [docs: align the product section and add a review skill](https://github.com/MultimodLabs/julka/pull/13) on **MultimodLabs/julka** (merged)
 - [perf: open sessions faster](https://github.com/MultimodLabs/julka/pull/10) on **MultimodLabs/julka** (merged)
 - [fix: tidy up popup, use toggles for all options](https://github.com/BaylorFarrell/-udm-14-Chrome-Rewrite/pull/1) on **BaylorFarrell/-udm-14-Chrome-Rewrite** (open)
 - [feat: run Claude through ACP and rebuild the desktop app around sessions](https://github.com/MultimodLabs/julka/pull/9) on **MultimodLabs/julka** (merged)
@@ -20,8 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [fix: pin pnpm in lockfile so frozen install works in CI](https://github.com/MultimodLabs/julka/pull/1) on **MultimodLabs/julka** (merged)
 - [Let Dependabot update the GitHub Actions only](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/63) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (merged)
 - [Record the breaking change of the Symfony AI 1.0 migration in the changelog](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/62) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (merged)
-- [Run the grid assistant on Symfony AI 1.0](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/61) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (merged)
-- [feat: Stop the build on a missing translation key](https://github.com/opencolibri/opencolibri.github.io/pull/7) on **opencolibri/opencolibri.github.io** (merged)
 
 ### Connect
 
