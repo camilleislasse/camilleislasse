@@ -7,7 +7,9 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
-- [feat: start agents on forge tickets in their own worktree](https://github.com/MultimodLabs/julka/pull/14) on **MultimodLabs/julka** (open)
+- [chore: run the pre-push checks in parallel](https://github.com/MultimodLabs/julka/pull/16) on **MultimodLabs/julka** (merged)
+- [refactor(core): share one database and one migration list](https://github.com/MultimodLabs/julka/pull/15) on **MultimodLabs/julka** (open)
+- [feat: start agents on forge tickets in their own worktree](https://github.com/MultimodLabs/julka/pull/14) on **MultimodLabs/julka** (merged)
 - [docs: align the product section and add a review skill](https://github.com/MultimodLabs/julka/pull/13) on **MultimodLabs/julka** (merged)
 - [perf: open sessions faster](https://github.com/MultimodLabs/julka/pull/10) on **MultimodLabs/julka** (merged)
 - [fix: tidy up popup, use toggles for all options](https://github.com/BaylorFarrell/-udm-14-Chrome-Rewrite/pull/1) on **BaylorFarrell/-udm-14-Chrome-Rewrite** (open)
@@ -20,8 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [ci: cache Tauri system packages](https://github.com/MultimodLabs/julka/pull/3) on **MultimodLabs/julka** (merged)
 - [docs: add install guide for macOS and Windows](https://github.com/MultimodLabs/julka/pull/2) on **MultimodLabs/julka** (merged)
 - [fix: pin pnpm in lockfile so frozen install works in CI](https://github.com/MultimodLabs/julka/pull/1) on **MultimodLabs/julka** (merged)
-- [Let Dependabot update the GitHub Actions only](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/63) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (merged)
-- [Record the breaking change of the Symfony AI 1.0 migration in the changelog](https://github.com/Guiziweb/GuiziwebSyliusGridAssistantPlugin/pull/62) on **Guiziweb/GuiziwebSyliusGridAssistantPlugin** (merged)
 
 ### Connect
 
