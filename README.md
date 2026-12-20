@@ -7,21 +7,21 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
+- [[BootstrapAdminUi] Draw the security logo once, its text following the theme color](https://github.com/Sylius/Stack/pull/469) on **Sylius/Stack** (open)
+- [[BootstrapAdminUi] Require the UI translations used by its templates](https://github.com/Sylius/Stack/pull/468) on **Sylius/Stack** (open)
+- [[BootstrapAdminUi] Show the accordion chevron with Tabler 1.3+](https://github.com/Sylius/Stack/pull/467) on **Sylius/Stack** (open)
+- [[Admin UI] Rename the dropdown customTrigger parameter to custom_trigger and support item attributes](https://github.com/Sylius/Stack/pull/466) on **Sylius/Stack** (open)
+- [[Admin UI] Add a documentation_url option to the page title](https://github.com/Sylius/Stack/pull/465) on **Sylius/Stack** (open)
+- [[Admin UI] Keep the resource when its string representation is empty](https://github.com/Sylius/Stack/pull/464) on **Sylius/Stack** (open)
+- [[Admin UI] Accept item attributes and an id in the accordion](https://github.com/Sylius/Stack/pull/463) on **Sylius/Stack** (open)
+- [[Admin UI] Put the modal test attribute on the modal element](https://github.com/Sylius/Stack/pull/462) on **Sylius/Stack** (open)
+- [[BootstrapAdminUi] Show the full name of the breadcrumb items on hover](https://github.com/Sylius/Stack/pull/461) on **Sylius/Stack** (open)
 - [chore: run the pre-push checks in parallel](https://github.com/MultimodLabs/julka/pull/16) on **MultimodLabs/julka** (merged)
-- [refactor(core): share one database and one migration list](https://github.com/MultimodLabs/julka/pull/15) on **MultimodLabs/julka** (open)
+- [refactor(core): share one database and one migration list](https://github.com/MultimodLabs/julka/pull/15) on **MultimodLabs/julka** (merged)
 - [feat: start agents on forge tickets in their own worktree](https://github.com/MultimodLabs/julka/pull/14) on **MultimodLabs/julka** (merged)
 - [docs: align the product section and add a review skill](https://github.com/MultimodLabs/julka/pull/13) on **MultimodLabs/julka** (merged)
 - [perf: open sessions faster](https://github.com/MultimodLabs/julka/pull/10) on **MultimodLabs/julka** (merged)
 - [fix: tidy up popup, use toggles for all options](https://github.com/BaylorFarrell/-udm-14-Chrome-Rewrite/pull/1) on **BaylorFarrell/-udm-14-Chrome-Rewrite** (open)
-- [feat: run Claude through ACP and rebuild the desktop app around sessions](https://github.com/MultimodLabs/julka/pull/9) on **MultimodLabs/julka** (merged)
-- [feat(core): supervise concurrent agent sessions](https://github.com/MultimodLabs/julka/pull/8) on **MultimodLabs/julka** (merged)
-- [chore: run tests and the core coverage gate before every push](https://github.com/MultimodLabs/julka/pull/7) on **MultimodLabs/julka** (merged)
-- [feat(core): drive an agent session](https://github.com/MultimodLabs/julka/pull/6) on **MultimodLabs/julka** (merged)
-- [feat(core): decode Claude Code stream-json events](https://github.com/MultimodLabs/julka/pull/5) on **MultimodLabs/julka** (merged)
-- [docs: add TDD, SOLID and no-comment rules](https://github.com/MultimodLabs/julka/pull/4) on **MultimodLabs/julka** (merged)
-- [ci: cache Tauri system packages](https://github.com/MultimodLabs/julka/pull/3) on **MultimodLabs/julka** (merged)
-- [docs: add install guide for macOS and Windows](https://github.com/MultimodLabs/julka/pull/2) on **MultimodLabs/julka** (merged)
-- [fix: pin pnpm in lockfile so frozen install works in CI](https://github.com/MultimodLabs/julka/pull/1) on **MultimodLabs/julka** (merged)
 
 ### Connect
 
