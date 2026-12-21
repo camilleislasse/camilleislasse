@@ -7,6 +7,9 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
+- [feat(core): store tasks in SQLite](https://github.com/MultimodLabs/julka/pull/19) on **MultimodLabs/julka** (merged)
+- [feat(core): model tasks and their stages](https://github.com/MultimodLabs/julka/pull/18) on **MultimodLabs/julka** (merged)
+- [ci: run the core's tests on Windows](https://github.com/MultimodLabs/julka/pull/17) on **MultimodLabs/julka** (merged)
 - [[BootstrapAdminUi] Draw the security logo once, its text following the theme color](https://github.com/Sylius/Stack/pull/469) on **Sylius/Stack** (open)
 - [[BootstrapAdminUi] Require the UI translations used by its templates](https://github.com/Sylius/Stack/pull/468) on **Sylius/Stack** (open)
 - [[BootstrapAdminUi] Show the accordion chevron with Tabler 1.3+](https://github.com/Sylius/Stack/pull/467) on **Sylius/Stack** (open)
@@ -19,9 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [chore: run the pre-push checks in parallel](https://github.com/MultimodLabs/julka/pull/16) on **MultimodLabs/julka** (merged)
 - [refactor(core): share one database and one migration list](https://github.com/MultimodLabs/julka/pull/15) on **MultimodLabs/julka** (merged)
 - [feat: start agents on forge tickets in their own worktree](https://github.com/MultimodLabs/julka/pull/14) on **MultimodLabs/julka** (merged)
-- [docs: align the product section and add a review skill](https://github.com/MultimodLabs/julka/pull/13) on **MultimodLabs/julka** (merged)
-- [perf: open sessions faster](https://github.com/MultimodLabs/julka/pull/10) on **MultimodLabs/julka** (merged)
-- [fix: tidy up popup, use toggles for all options](https://github.com/BaylorFarrell/-udm-14-Chrome-Rewrite/pull/1) on **BaylorFarrell/-udm-14-Chrome-Rewrite** (open)
 
 ### Connect
 
