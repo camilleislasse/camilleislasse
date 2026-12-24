@@ -7,6 +7,7 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
+- [[Admin] Widen the content container on large screens](https://github.com/Sylius/Sylius/pull/19460) on **Sylius/Sylius** (open)
 - [[Admin] Align the slug error with the name error in the taxon and product forms](https://github.com/Sylius/Sylius/pull/19459) on **Sylius/Sylius** (merged)
 - [[Admin] Fix the product taxon grid code column showing the product name](https://github.com/Sylius/Sylius/pull/19458) on **Sylius/Sylius** (merged)
 - [feat(core): store tasks in SQLite](https://github.com/MultimodLabs/julka/pull/19) on **MultimodLabs/julka** (merged)
@@ -21,7 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [[Admin UI] Accept item attributes and an id in the accordion](https://github.com/Sylius/Stack/pull/463) on **Sylius/Stack** (merged)
 - [[Admin UI] Put the modal test attribute on the modal element](https://github.com/Sylius/Stack/pull/462) on **Sylius/Stack** (merged)
 - [[BootstrapAdminUi] Show the full name of the breadcrumb items on hover](https://github.com/Sylius/Stack/pull/461) on **Sylius/Stack** (merged)
-- [chore: run the pre-push checks in parallel](https://github.com/MultimodLabs/julka/pull/16) on **MultimodLabs/julka** (merged)
 
 ### Connect
 
