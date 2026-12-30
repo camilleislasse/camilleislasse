@@ -7,10 +7,10 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
-- [[Admin UI] Do not fail on forms without CSRF token](https://github.com/Sylius/Stack/pull/475) on **Sylius/Stack** (open)
-- [[Admin UI] Render the CSRF token fields only when CSRF protection is enabled](https://github.com/Sylius/Stack/pull/474) on **Sylius/Stack** (open)
+- [[Admin UI] Do not fail on forms without CSRF token](https://github.com/Sylius/Stack/pull/475) on **Sylius/Stack** (merged)
+- [[Admin UI] Render the CSRF token fields only when CSRF protection is enabled](https://github.com/Sylius/Stack/pull/474) on **Sylius/Stack** (merged)
 - [Do not set the csrf_protection option of the filters form when the forms have no CSRF protection](https://github.com/Sylius/SyliusGridBundle/pull/541) on **Sylius/SyliusGridBundle** (open)
-- [[Admin UI] Render the sidebar menu content through a menu hook](https://github.com/Sylius/Stack/pull/473) on **Sylius/Stack** (open)
+- [[Admin UI] Render the sidebar menu content through a menu hook](https://github.com/Sylius/Stack/pull/473) on **Sylius/Stack** (merged)
 - [[Admin] Widen the content container on large screens](https://github.com/Sylius/Sylius/pull/19460) on **Sylius/Sylius** (open)
 - [[Admin] Align the slug error with the name error in the taxon and product forms](https://github.com/Sylius/Sylius/pull/19459) on **Sylius/Sylius** (merged)
 - [[Admin] Fix the product taxon grid code column showing the product name](https://github.com/Sylius/Sylius/pull/19458) on **Sylius/Sylius** (merged)
