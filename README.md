@@ -7,6 +7,8 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
+- [feat(desktop): add the board model](https://github.com/MultimodLabs/julka/pull/22) on **MultimodLabs/julka** (merged)
+- [feat(desktop): expose tasks to the UI](https://github.com/MultimodLabs/julka/pull/20) on **MultimodLabs/julka** (merged)
 - [[Admin UI] Do not fail on forms without CSRF token](https://github.com/Sylius/Stack/pull/475) on **Sylius/Stack** (merged)
 - [[Admin UI] Render the CSRF token fields only when CSRF protection is enabled](https://github.com/Sylius/Stack/pull/474) on **Sylius/Stack** (merged)
 - [Do not set the csrf_protection option of the filters form when the forms have no CSRF protection](https://github.com/Sylius/SyliusGridBundle/pull/541) on **Sylius/SyliusGridBundle** (open)
@@ -20,8 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [[BootstrapAdminUi] Draw the security logo once, its text following the theme color](https://github.com/Sylius/Stack/pull/469) on **Sylius/Stack** (merged)
 - [[AdminUi] Require the UI translations used by the templates of the kits](https://github.com/Sylius/Stack/pull/468) on **Sylius/Stack** (merged)
 - [[BootstrapAdminUi] Show the accordion chevron with Tabler 1.3+](https://github.com/Sylius/Stack/pull/467) on **Sylius/Stack** (merged)
-- [[Admin UI] Rename the dropdown customTrigger parameter to custom_trigger and support item attributes](https://github.com/Sylius/Stack/pull/466) on **Sylius/Stack** (merged)
-- [[Admin UI] Add a documentation_url option to the page title](https://github.com/Sylius/Stack/pull/465) on **Sylius/Stack** (merged)
 
 ### Connect
 
