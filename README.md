@@ -7,6 +7,9 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 
 ### Working on
 
+- [feat(core): tie a run to its task](https://github.com/MultimodLabs/julka/pull/25) on **MultimodLabs/julka** (merged)
+- [feat: create a task from a GitHub issue](https://github.com/MultimodLabs/julka/pull/24) on **MultimodLabs/julka** (merged)
+- [feat(desktop): show the board](https://github.com/MultimodLabs/julka/pull/23) on **MultimodLabs/julka** (merged)
 - [feat(desktop): add the board model](https://github.com/MultimodLabs/julka/pull/22) on **MultimodLabs/julka** (merged)
 - [feat(desktop): expose tasks to the UI](https://github.com/MultimodLabs/julka/pull/20) on **MultimodLabs/julka** (merged)
 - [[Admin UI] Do not fail on forms without CSRF token](https://github.com/Sylius/Stack/pull/475) on **Sylius/Stack** (merged)
@@ -19,9 +22,6 @@ Sylius & Symfony developer, exploring how AI can change the way we build PHP app
 - [feat(core): store tasks in SQLite](https://github.com/MultimodLabs/julka/pull/19) on **MultimodLabs/julka** (merged)
 - [feat(core): model tasks and their stages](https://github.com/MultimodLabs/julka/pull/18) on **MultimodLabs/julka** (merged)
 - [ci: run the core's tests on Windows](https://github.com/MultimodLabs/julka/pull/17) on **MultimodLabs/julka** (merged)
-- [[BootstrapAdminUi] Draw the security logo once, its text following the theme color](https://github.com/Sylius/Stack/pull/469) on **Sylius/Stack** (merged)
-- [[AdminUi] Require the UI translations used by the templates of the kits](https://github.com/Sylius/Stack/pull/468) on **Sylius/Stack** (merged)
-- [[BootstrapAdminUi] Show the accordion chevron with Tabler 1.3+](https://github.com/Sylius/Stack/pull/467) on **Sylius/Stack** (merged)
 
 ### Connect
 
